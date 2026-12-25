@@ -1,6 +1,6 @@
 # Zahid Clay & Slate - demo website
 
-Ye demo page hai jo dukaan ka poora rate list dikhata hai. Rates Zahid ke catalogue se liye hain. Poora site ek hi file me hai: `index.html`, aur GitHub Pages par live hai.
+Ye Zahid Clay & Slate ki website hai jo dukaan ka poora rate list dikhata hai. Rates Zahid ke catalogue se liye hain. Poora site ek hi file me hai: `index.html`, aur GitHub Pages par live hai.
 
 Abhi 64 items hain, 6 category me: Slate pencils, Nakumatt, Clay, Shale stone / raw stone, Combos aur parcels, Shapes.
 
@@ -57,7 +57,7 @@ Site par Zahid ka number lagaya hua hai: `917697832969`. Number badalna ho to ha
 
 ## Pata aur samay
 
-Footer me `[apna pata yahan likhein]` aur samay ki line badal dijiye.
+Footer me pata `Shop: Mandsaur, Madhya Pradesh` likha hai aur samay ki line hai - badalna ho to wahi badal dijiye.
 
 ## Aage kya ho sakta hai
 
