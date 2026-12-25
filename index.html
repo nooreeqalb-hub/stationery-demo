@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zahid Stationery - Order WhatsApp par</title>
+<meta name="description" content="Slate pencil, nakumatt, copy, pen, geometry box. Cash on delivery, order WhatsApp par confirm hoga.">
+<meta name="theme-color" content="#0b5d3b">
+<style>
+  :root{
+    --green:#0b5d3b;
+    --green-dark:#084a2f;
+    --wa:#0f7b4f;
+    --ink:#14201a;
+    --muted:#4a5a52;
+    --line:#d8e0db;
+    --bg:#f6f8f7;
+    --card:#ffffff;
+    --amber:#f4b942;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif;
+    font-size:17px;
+    line-height:1.55;
+  }
+  a{color:var(--green-dark)}
+  .skip{
+    position:absolute;left:-9999px;top:0;background:#fff;color:var(--ink);
+    padding:12px 16px;border:2px solid var(--green);border-radius:8px;z-index:99;
+  }
+  .skip:focus{left:12px;top:12px}
+
+  .demo{
+    background:#fff4d6;
+    color:#5a4200;
+    font-size:14px;
+    text-align:center;
+    padding:8px 14px;
+    border-bottom:1px solid #efdca6;
+  }
+
+  header.top{
+    background:var(--green);
+    color:#fff;
+    padding:18px 16px 20px;
+  }
+  header.top .wrap{max-width:760px;margin:0 auto}
+  .brand{
+    display:flex;align-items:center;gap:12px;
+    font-size:1.45rem;font-weight:700;letter-spacing:.2px;
+    margin:0 0 6px;
+  }
+  .brand .mark{
+    width:42px;height:42px;flex:0 0 42px;border-radius:12px;
+    background:#fff;color:var(--green);
+    display:flex;align-items:center;justify-content:center;
+    font-size:1.25rem;font-weight:800;
+  }
+  .tagline{margin:0;color:#dff0e7;font-size:1rem}
+
+  main{max-width:760px;margin:0 auto;padding:0 16px 8px}
+  .intro{padding:18px 0 4px;color:var(--ink)}
+  .intro p{margin:0 0 12px}
+
+  .cod{
+    display:flex;gap:10px;align-items:flex-start;
+    background:#e8f5ee;
+    border:1px solid #bfe3d0;
+    border-radius:12px;
+    padding:12px 14px;
+    margin:14px 0 6px;
+    font-size:1rem;
+    color:#0a4a30;
+  }
+  .cod b{font-weight:700}
+
+  h2{
+    font-size:1.2rem;
+    margin:26px 0 12px;
+  }
+
+  ul.grid{
+    list-style:none;
+    margin:0;padding:0;
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:12px;
+  }
+  @media (min-width:560px){
+    ul.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+  }
+
+  li.card{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:10px;
+    display:flex;
+    flex-direction:column;
+    box-shadow:0 1px 2px rgba(10,40,25,.05);
+  }
+  .ph{
+    aspect-ratio:4/3;
+    border-radius:10px;
+    background:
+      repeating-linear-gradient(45deg,#eef2f0,#eef2f0 10px,#e6ece9 10px,#e6ece9 20px);
+    border:1px dashed #c2cfc8;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#6b7d74;
+    font-size:.85rem;
+    letter-spacing:.4px;
+    text-transform:uppercase;
+  }
+  li.card h3{
+    font-size:1rem;
+    line-height:1.35;
+    margin:10px 0 2px;
+    font-weight:700;
+  }
+  .rate{
+    margin:0 0 10px;
+    font-size:1.12rem;
+    font-weight:700;
+    color:var(--green-dark);
+  }
+  .rate span{
+    font-size:.82rem;
+    font-weight:500;
+    color:var(--muted);
+  }
+  .order{
+    margin-top:auto;
+    display:block;
+    text-align:center;
+    text-decoration:none;
+    background:var(--wa);
+    color:#fff;
+    font-weight:700;
+    font-size:1rem;
+    padding:14px 10px;
+    min-height:48px;
+    border-radius:10px;
+  }
+  .order:hover,.order:focus{background:#0b6340}
+  .order:focus-visible,.btn:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+
+  footer{
+    margin-top:26px;
+    background:var(--green);
+    color:#eaf5ef;
+    padding:22px 16px 28px;
+  }
+  footer .wrap{max-width:760px;margin:0 auto}
+  footer h2{color:#fff;margin:0 0 8px;font-size:1.15rem}
+  footer p{margin:0 0 10px}
+  .btn{
+    display:block;
+    text-align:center;
+    text-decoration:none;
+    background:#fff;
+    color:var(--green-dark);
+    font-weight:800;
+    font-size:1.05rem;
+    padding:16px;
+    min-height:52px;
+    border-radius:12px;
+    margin:14px 0 16px;
+  }
+  .btn:hover,.btn:focus{background:#e8f5ee}
+  .meta{
+    font-size:.95rem;
+    color:#cfe6da;
+    margin:0 0 4px;
+  }
+  .small{
+    font-size:.85rem;
+    color:#cfe6da;
+    margin-top:14px;
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#products">Seedha products par jao</a>
+
+<p class="demo">Demo site - rates aur WhatsApp number sample hain, baad me badle ja sakte hain.</p>
+
+<header class="top">
+  <div class="wrap">
+    <h1 class="brand"><span class="mark" aria-hidden="true">Z</span>Zahid Stationery</h1>
+    <p class="tagline">Slate pencil, nakumatt aur roz ka stationery - ek hi dukaan se.</p>
+  </div>
+</header>
+
+<main>
+  <section class="intro" aria-labelledby="intro-h">
+    <h2 id="intro-h" style="margin-top:18px">Dukaan ke bare me</h2>
+    <p>Hum school aur ghar ke liye roz ka stationery bechte hain - slate pencil, nakumatt, copy, pen aur geometry box. Rate niche diye hue hain. Order karne ke liye bas "Order karo" dabaiye, WhatsApp par message taiyar ho jayega.</p>
+  </section>
+
+  <p class="cod"><span aria-hidden="true">&#128666;</span><span><b>Cash on delivery</b> - order WhatsApp par confirm hoga.</span></p>
+
+  <section id="products" aria-labelledby="prod-h">
+    <h2 id="prod-h">Hamara saaman</h2>
+    <ul class="grid">
+
+      <!-- PRODUCT 1 -->
+      <li class="card">
+        <div class="ph" role="img" aria-label="Slate pencil ki photo - abhi placeholder">Photo</div>
+        <h3>Slate Pencil</h3>
+        <p class="rate">&#8377;5 <span>/ piece</span></p>
+        <a class="order" href="https://wa.me/919999999999?text=Assalam%20alaikum%2C%20mujhe%20Slate%20Pencil%20chahiye.%20Rate%3A%20%E2%82%B95" aria-label="Slate Pencil order karo, WhatsApp par">Order karo</a>
+      </li>
+
+      <!-- PRODUCT 2 -->
+      <li class="card">
+        <div class="ph" role="img" aria-label="Nakumatt ki photo - abhi placeholder">Photo</div>
+        <h3>Nakumatt</h3>
+        <p class="rate">&#8377;10 <span>/ piece</span></p>
+        <a class="order" href="https://wa.me/919999999999?text=Assalam%20alaikum%2C%20mujhe%20Nakumatt%20chahiye.%20Rate%3A%20%E2%82%B910" aria-label="Nakumatt order karo, WhatsApp par">Order karo</a>
+      </li>
+
+      <!-- PRODUCT 3 -->
+      <li class="card">
+        <div class="ph" role="img" aria-label="Copy ki photo - abhi placeholder">Photo</div>
+        <h3>Copy - 200 page</h3>
+        <p class="rate">&#8377;40 <span>/ copy</span></p>
+        <a class="order" href="https://wa.me/919999999999?text=Assalam%20alaikum%2C%20mujhe%20Copy%20200%20page%20chahiye.%20Rate%3A%20%E2%82%B940" aria-label="Copy 200 page order karo, WhatsApp par">Order karo</a>
+      </li>
+
+      <!-- PRODUCT 4 -->
+      <li class="card">
+        <div class="ph" role="img" aria-label="Pen ki photo - abhi placeholder">Photo</div>
+        <h3>Pen - blue / black</h3>
+        <p class="rate">&#8377;10 <span>/ pen</span></p>
+        <a class="order" href="https://wa.me/919999999999?text=Assalam%20alaikum%2C%20mujhe%20Pen%20chahiye.%20Rate%3A%20%E2%82%B910" aria-label="Pen order karo, WhatsApp par">Order karo</a>
+      </li>
+
+      <!-- PRODUCT 5 -->
+      <li class="card">
+        <div class="ph" role="img" aria-label="Geometry box ki photo - abhi placeholder">Photo</div>
+        <h3>Geometry Box</h3>
+        <p class="rate">&#8377;120 <span>/ set</span></p>
+        <a class="order" href="https://wa.me/919999999999?text=Assalam%20alaikum%2C%20mujhe%20Geometry%20Box%20chahiye.%20Rate%3A%20%E2%82%B9120" aria-label="Geometry Box order karo, WhatsApp par">Order karo</a>
+      </li>
+
+      <!-- PRODUCT 6 -->
+      <li class="card">
+        <div class="ph" role="img" aria-label="Eraser aur sharpener ki photo - abhi placeholder">Photo</div>
+        <h3>Eraser + Sharpener</h3>
+        <p class="rate">&#8377;10 <span>/ set</span></p>
+        <a class="order" href="https://wa.me/919999999999?text=Assalam%20alaikum%2C%20mujhe%20Eraser%20aur%20Sharpener%20chahiye.%20Rate%3A%20%E2%82%B910" aria-label="Eraser aur Sharpener order karo, WhatsApp par">Order karo</a>
+      </li>
+
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <h2>Order ya sawaal?</h2>
+    <p>WhatsApp par message kariye - rate, stock aur delivery ki baat wahi par ho jayegi.</p>
+    <a class="btn" href="https://wa.me/919999999999?text=Assalam%20alaikum%2C%20mujhe%20stationery%20order%20karna%20hai." aria-label="WhatsApp par Zahid Stationery ko message karo">WhatsApp par baat karo</a>
+    <p class="meta">WhatsApp: +91 99999 99999 (sample number)</p>
+    <p class="meta">Dukaan: [apna pata yahan likhein]</p>
+    <p class="meta">Samay: roz subah 9 se raat 8 baje tak</p>
+    <p class="small">Cash on delivery - order WhatsApp par confirm hoga. Ye ek demo page hai.</p>
+  </div>
+</footer>
+</body>
+</html>
