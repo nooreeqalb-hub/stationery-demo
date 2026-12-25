@@ -1,41 +1,59 @@
-# Zahid Stationery - demo website
+# Zahid Clay & Slate - demo website
 
-Ye ek demo (sample) page hai jo dukaan ka catalogue dikhata hai. Poora site ek hi file me hai: `index.html`. GitHub Pages par live hai.
+Ye demo page hai jo dukaan ka poora rate list dikhata hai. Rates Zahid ke catalogue se liye hain. Poora site ek hi file me hai: `index.html`, aur GitHub Pages par live hai.
 
-## Rate kaise badlein
+Abhi 64 items hain, 6 category me: Slate pencils, Nakumatt, Clay, Shale stone / raw stone, Combos aur parcels, Shapes.
 
-`index.html` kholiye aur `class="rate"` wali line dhoondhiye. Example:
+## Rate ya naam kaise badlein
+
+`index.html` kholiye aur us item ka block dhoondhiye. Har item aisa dikhta hai:
 
 ```html
-<p class="rate">&#8377;5 <span>/ piece</span></p>
+<li class="card" data-cat="C">
+  <h3>Punjab mitti</h3>
+  <p class="det">1 kg</p>
+  <p class="price"><span class="sp">&#8377;199</span> <s>&#8377;389</s></p>
+  ...
+</li>
 ```
 
-`5` ki jagah naya rate likh dijiye. `&#8377;` matlab rupee ka nishan (₹).
+- `sp` wala rate bikri ka rate hai, `<s>` wala MRP (struck-through).
+- `data-cat` se category tay hoti hai: `S` Slate pencils, `N` Nakumatt, `C` Clay, `R` Shale stone, `P` Combos aur parcels, `H` Shapes.
 
-## Naya product kaise jodein
+## Naya item kaise jodein
 
-Ek poora `<li class="card"> ... </li>` block copy karke niche chipka dijiye, phir naam, rate aur WhatsApp message badal dijiye.
+Ek poora `<li class="card"> ... </li>` block copy karke niche paste kar dijiye, phir naam, detail, rate, MRP aur `data-cat` badal dijiye. Upar "Sab (64)" wale button me number bhi badha dijiye.
+
+## Aasan tarika (items.txt)
+
+Repo me `items.txt` aur `build.py` bhi hain. `items.txt` me ek line = ek item:
+
+```
+C|Punjab mitti||199|389
+```
+
+Yani: category | naam | chhoti detail | bikri rate | MRP. Isme line badal kar ya jod kar, computer par `python3 build.py` chalane se `index.html` naya ban jata hai. Poora catalogue isi tarah manage ho sakta hai.
 
 ## Photo kaise lagayein
 
-Abhi har product par "Photo" wala khali box hai. Jab photo ho jaye:
+Abhi har item par "Photo" wala khali box hai. Photo ho jaye to:
 
-1. Photo ko repo me `photo/` folder me daaliye (jaise `photo/slate-pencil.jpg`).
-2. `index.html` me is line ko:
+1. Photo repo me `photo/` folder me daaliye (jaise `photo/punjab-mitti.jpg`).
+2. `index.html` me us item ki line:
 
 ```html
-<div class="ph" role="img" aria-label="Slate pencil ki photo - abhi placeholder">Photo</div>
+<div class="ph" role="img" aria-label="Punjab mitti ki photo - abhi placeholder">Photo</div>
 ```
 
 isse badal dijiye:
 
 ```html
-<img src="photo/slate-pencil.jpg" alt="Slate pencil" style="width:100%;border-radius:10px">
+<img src="photo/punjab-mitti.jpg" alt="Punjab mitti" style="width:100%;border-radius:10px">
 ```
 
 ## WhatsApp number
 
-Site par Zahid ka number lagaya hua hai: `917697832969`. Number badalna ho to har jagah (har "Order karo" button aur footer) isko naye number se badal dijiye - desh code ke saath, bina `+` ya space ke. Jaise `919876543210`.
+Site par Zahid ka number lagaya hua hai: `917697832969`. Number badalna ho to har jagah (har "Order karo" button aur footer) isko naye number se badal dijiye - desh code ke saath, bina `+` ya space ke.
 
 ## Pata aur samay
 
@@ -43,23 +61,9 @@ Footer me `[apna pata yahan likhein]` aur samay ki line badal dijiye.
 
 ## Aage kya ho sakta hai
 
-- Apna domain (jaise zahidstationery.in)
 - Asli product photos
 - Stock (kitna bacha hai) dikhana
 - Order form - naam, pata, quantity
 - UPI QR / online payment
 - Delivery charge aur area
-
-Ye sab add ho sakta hai; pehle simple page se shuru karna theek hai.
-
-## Variants (roasted)
-
-Mitti ke product card par variants ki ek chhoti line hai, jaise:
-
-```html
-<p class="variants">Non-roasted &middot; Semi-roasted &middot; Half-roasted &middot; Fully roasted</p>
-```
-
-Jo variants chahiye wahi likh dijiye, beech me `&middot;` (chhota dot). Agar kisi variant ka rate alag hai to rate ki jagah "rate WhatsApp par" likh dijiye.
-
-Order ka WhatsApp message bhi `wa.me/...?text=` ke andar hota hai - usme bhi variant ki baat likhi hui hai, chahe to badal dijiye.
+- Apna domain (jaise zahidclay.in)
