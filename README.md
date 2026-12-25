@@ -51,3 +51,15 @@ Footer me `[apna pata yahan likhein]` aur samay ki line badal dijiye.
 - Delivery charge aur area
 
 Ye sab add ho sakta hai; pehle simple page se shuru karna theek hai.
+
+## Variants (roasted)
+
+Mitti ke product card par variants ki ek chhoti line hai, jaise:
+
+```html
+<p class="variants">Non-roasted &middot; Semi-roasted &middot; Half-roasted &middot; Fully roasted</p>
+```
+
+Jo variants chahiye wahi likh dijiye, beech me `&middot;` (chhota dot). Agar kisi variant ka rate alag hai to rate ki jagah "rate WhatsApp par" likh dijiye.
+
+Order ka WhatsApp message bhi `wa.me/...?text=` ke andar hota hai - usme bhi variant ki baat likhi hui hai, chahe to badal dijiye.
