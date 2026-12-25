@@ -35,7 +35,7 @@ isse badal dijiye:
 
 ## WhatsApp number
 
-Abhi sample number hai: `919999999999`. Har jagah (har "Order karo" button aur footer) isko apne number se badal dijiye - desh code ke saath, bina `+` ya space ke. Jaise `919876543210`.
+Site par Zahid ka number lagaya hua hai: `917697832969`. Number badalna ho to har jagah (har "Order karo" button aur footer) isko naye number se badal dijiye - desh code ke saath, bina `+` ya space ke. Jaise `919876543210`.
 
 ## Pata aur samay
 
