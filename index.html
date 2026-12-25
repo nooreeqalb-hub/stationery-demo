@@ -26,6 +26,7 @@
   .cod{display:flex;gap:10px;align-items:flex-start;background:#e8f5ee;border:1px solid #bfe3d0;border-radius:12px;padding:12px 14px;margin:14px 0 6px;color:#0a4a30}
   h2{font-size:1.2rem;margin:24px 0 10px}
   .filters{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px;-webkit-overflow-scrolling:touch}
+  @media (min-width:700px){.filters{flex-wrap:wrap;overflow:visible}}
   .chip{flex:0 0 auto;font:inherit;font-size:.92rem;font-weight:600;padding:11px 14px;min-height:44px;border-radius:999px;border:1px solid #b9c9c1;background:#fff;color:var(--green-dark);cursor:pointer}
   .chip[aria-pressed="true"]{background:var(--green);color:#fff;border-color:var(--green)}
   .chip:focus-visible,.order:focus-visible,.btn:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
