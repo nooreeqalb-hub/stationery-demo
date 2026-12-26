@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nooreeqalb-hub.github.io/stationery-demo/sitemap.xml
